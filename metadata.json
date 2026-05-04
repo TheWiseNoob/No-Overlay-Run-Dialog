@@ -1,0 +1,6 @@
+{
+    "uuid": "transparent-run-dialog@djgriffinweb.dev",
+    "name": "No Overlay Run Dialog",
+    "description": "Removes the dark background overlay from the Alt+F2 dialog",
+    "shell-version": [ "48", "49", "50" ]
+}
